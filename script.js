@@ -6,7 +6,7 @@ let clickCount = 0;
 
 const messages = [
     "¿Estás segura, Loren?",
-    "¡Piénsalo bien, amor!",
+    "¡Piénsalo bien!",
     "No me digas que no...",
     "Por favoooor",
     "¡Me vas a hacer llorar!",
@@ -40,4 +40,5 @@ yesBtn.addEventListener('click', () => {
         <h1 class="final-msg">¡SABÍA QUE IBAS A DECIR QUE SÍ, LOREN! ❤️</h1>
         <p style="font-weight: bold; color: #555;">¡Nos vemos el 14! Sos la mejor del mundo.</p>
     `;
+
 });
